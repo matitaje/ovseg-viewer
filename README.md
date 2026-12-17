@@ -1,13 +1,13 @@
 # ovseg-viewer
 
-Visor web de predicciones para el proyecto [ovseg-ovarian-segmentation](https://github.com/matitaje/ovseg-ovarian-segmentation)
+Visor web de predicciones para el proyecto [ovseg-ovarian-segmentation](https://github.com/MolnarkitektAB/ovseg-ovarian-segmentation)
 — pensado para que un médico pueda revisar visualmente las predicciones del modelo
 sobre imágenes whole-slide completas, con zoom real, sin instalar nada ni loguearse.
 
 Página estática (HTML/JS puro, [OpenSeadragon](https://openseadragon.github.io/) vía
 CDN) — no hay backend. Todos los datos (tiles DeepZoom + `manifest.json`) viven en un
 bucket de GCS público de solo lectura, generados por
-[`scripts/generate_viewer_tiles.py`](https://github.com/matitaje/ovseg-ovarian-segmentation/blob/master/scripts/generate_viewer_tiles.py)
+[`scripts/generate_viewer_tiles.py`](https://github.com/MolnarkitektAB/ovseg-ovarian-segmentation/blob/master/scripts/generate_viewer_tiles.py)
 del repo principal.
 
 ## Cómo funciona
